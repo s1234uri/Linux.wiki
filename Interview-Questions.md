@@ -57,6 +57,7 @@ ii) Server Hardening Tasks:
 9)Set the log rotate
 
 iii) What is the KDUMP
+
 iv) Patching Activity
  iv.i) How to role back patching actrivity
  iv.ii) Kernel panic error
@@ -66,21 +67,39 @@ iv) Patching Activity
 v) Showing 90% disk utilization but when we see in that filesystem(/u01) it is showing empty only.
  
 vi) how to create a user and that should be ask reset the password at first login.
+
 vii) LVM extention, reduce and creation 
+
 viii)Multipathing 
+
 ix) How to mount the filesystem using the LUN.
+
 x)Unable to access the host through ssh.
+
 xi) Integrate the LDAP and DNS
+
 xii) Getting access timedout while connecting to the host through ssh.
+
 xiii) Host is hung/not responding
+
 xiv)password less authentication
+
 xv) NFS configuration & diff b/w nfs3 and nfs4 version
+
 xvi) What is handshake 
+
 xvii)Server build
+
 xviii) How to take the clone and snapshot in vcentre
+
 xix) What is the diff b/w clone and snapshot
+
 xx) usermanagement
+
 xxi) Performanc tunning (top,sar, vmstat and iostat)
+
 xxii) Subcribe the host to redhat portal
+
 xxiii) How to copy the file with timestamp
+
 xxiv) How to scan the new disk in the system.
