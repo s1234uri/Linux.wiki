@@ -1,22 +1,49 @@
 
 
-i) House keeping alerts:
+ i) Housekeeping alerts:
 1) Filesystems space issues
-   Ans:) i) First we need to get verify which files or directories utilizing the more space("#du -sh |  grep G" , if those are apps or db we need to check with them and based on their response we can move further.
-         ii) archive(zip ,gzip and tar )
+
+   Ans:) i) First we need to get verify which files or directories utilizing the more space    
+               
+        ("#du -sh |  grep G" , if those are apps or db we need to check with respective team and based on their response we can move further.
+       
+     ii) archive(zip ,gzip and tar )
+
 		  ZIP: To archive "#zip dest source" To Extract the zip file "#unzip zipfile"  -- We can do on files and dir
-		  TAR: To archive the dir/file "#tar -cvzf 
-		  gzip:Only for files
+
+		  TAR: To archive the dir/file "#tar -cvzf file.tar.gz file/dir (tar+gzip)"    -- We can do on files and dir
+
+		  gzip:	gzip sourcename  -- it will create the file and delete the source 	-- Only on files
 		  To delete the files or directories 
 		  # rm -rf dir/file
-		  
-2) CPU high utilization
-3) Memory high utilization
+		  iii) Deleted processes are using the high space  "#lsof | egrep "deleted|COMMAND or ps -ef |grep -i deleted " Then we have to kill the those proceses.
+ 
 
+ 
+2) CPU high utilization
+   
+We need to check the load average "uptime or top"
+ 
+   Check the process which are utilizing the high cpu: If those processes are related apps or db then inform to respective team
+
+   To know the average of cpu utilization "# sar -u"
+ 
+  
+3) Memory high utilization
+   We need to check the load average "uptime or top"
+	
+   Check the process which are utilizing the high Memory: If those processes are related apps or db then inform to respective team.
+   We need to check the memory size "free -g"
+ 
+   If incase buffer is using the high memory then we can clean it with help of team
+   #sync; echo 1 > /proc/sys/vm/drop_caches
+   #sync; echo 2 > /proc/sys/vm/drop_caches
+   #sync; echo 3 > /proc/sys/vm/drop_caches
+   
 ii) Server Hardening Tasks:
 
 1) Banner setup
-2) MOTD(Message of the day)
+2) MOTD (Message of the day)
 3) Set the password for single user mode and grub
 4) PAM policies
 5) Vulneribilies check up
@@ -52,3 +79,4 @@ xx) usermanagement
 xxi) Performanc tunning (top,sar, vmstat and iostat)
 xxii) Subcribe the host to redhat portal
 xxiii) How to copy the file with timestamp
+xxiv) How to scan the new disk in the system.
