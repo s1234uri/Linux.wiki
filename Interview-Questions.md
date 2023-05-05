@@ -81,8 +81,8 @@ ii) Server Hardening Tasks:
        We can see the encrypted password in    "# cat /boot/grub2/user.cfg"
 
        To update the grub password to kernel need to execute below command
+       " grub2-mkconfig -o /boot/grub2/grub.cfg"  
 
-                " grub2-mkconfig -o /boot/grub2/grub.cfg" 
 4) PAM policies
    
 5) Vulnerabilities checkup     ---OS related 
@@ -92,7 +92,7 @@ ii) Server Hardening Tasks:
 6) Permit root login -- Disable
     We have to disable the root login access for security purpose.
    
-<img width="425" alt="image" src="https://user-images.githubusercontent.com/34210666/236521482-addc8d0f-3c82-4e80-a210-bdc2d086f879.png"> 
+    <img width="425" alt="image" src="https://user-images.githubusercontent.com/34210666/236521482-addc8d0f-3c82-4e80-a210-bdc2d086f879.png"> 
  
 We need to change the permit root login "yes to no"
 
@@ -102,7 +102,7 @@ We need to change the permit root login "yes to no"
      
            " # systemctl disable service name"
 
-<img width="530" alt="image" src="https://user-images.githubusercontent.com/34210666/236522008-b66fedf7-2167-4b8d-9325-a3f8a3ffba7c.png">
+   <img width="530" alt="image" src="https://user-images.githubusercontent.com/34210666/236522008-b66fedf7-2167-4b8d-9325-a3f8a3ffba7c.png">
 
 
 8)Disable ctl+alt+del functions
@@ -136,7 +136,6 @@ Manual -- #yum update -y or yum update --secuirty
 Tools -- Based on the environment the can use some tools for patching like RPC (Real patching continuous), Bigfix , System manager (AWS service   and Anisble( We need to create the playbook for patch and run it ).
 
 RPC : 
-
 We need to add the servers name in the activity and schedule it as per patching schedule time and Execute the activity.
 
 Note: If we want to exclude the packages like java or python (application related because we could face compatible issues), we need to add it in the exclude option.
@@ -147,12 +146,13 @@ There we can see the completion or failed patching status with server names. We 
  iv.i) How to role back patching activity
  
  Login to the server and check the last updated packages by using " yum history" Here we can see the output like below mentioned.
+
 <img width="533" alt="image" src="https://user-images.githubusercontent.com/34210666/236527818-f1e48d2f-e0fe-4af4-be38-79f547021d51.png">
 
  
 Run the below command to role it back 
 
-# yum history undo ID
+  #yum history undo ID
 
  iv.ii) Kernel panic error.
 
