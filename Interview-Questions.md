@@ -40,8 +40,11 @@ We need to check the load average "uptime or top"
 <img width="484" alt="image" src="https://user-images.githubusercontent.com/34210666/236285303-6cc50a91-8d90-42aa-ac73-ba6ecb812302.png">
 
    If incase buffer is using the high memory then we can clean it with help of team
+
    #sync; echo 1 > /proc/sys/vm/drop_caches
+
    #sync; echo 2 > /proc/sys/vm/drop_caches
+
    #sync; echo 3 > /proc/sys/vm/drop_caches
    
 ii) Server Hardening Tasks:
