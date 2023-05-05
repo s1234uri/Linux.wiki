@@ -50,8 +50,28 @@ We need to check the load average "uptime or top"
 ii) Server Hardening Tasks:
 
 1) Banner setup
-2) MOTD (Message of the day)
+
+      Log in to remote Linux and Unix server.
+
+      Edit the "/etc/ssh/sshd_config" file.
+
+      Add/edit config option. For example: Banner /etc/ssh/my_banner
+      
+<img width="371" alt="image" src="https://user-images.githubusercontent.com/34210666/236399053-2e67fdb3-3aed-47ce-8119-c21d4ade02f4.png">
+
+      Make sure you create a new file called /etc/ssh/my_banner file.
+      Restart the sshd. systemctl restart sshd.service
+<img width="319" alt="image" src="https://user-images.githubusercontent.com/34210666/236399218-c4de60a5-16e9-4469-a0e6-5bde037876f8.png">
+
+2) MOTD (Message of the day):
+   This is for to convey the activities of the systems like reboot or patching or it going to down like this.
+   We need to add the message in /etc/motd file
+   All users can see that msg when he login through ssh like.
+ 
+<img width="482" alt="image" src="https://user-images.githubusercontent.com/34210666/236400344-c3c3690d-3c96-4be1-a844-820708ab01b2.png">
+
 3) Set the password for single user mode and grub
+
 4) PAM policies
 5) Vulneribilies check up
 6) Permit root login -- Disable
