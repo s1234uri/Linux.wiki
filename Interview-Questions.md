@@ -131,9 +131,11 @@ We need to inform to app and db team to stop the db and app. once we get the con
 
 Perform the patching:
 
-Manual -- #yum update -y or yum update --secuirty
+Manual -- 
 
-Tools -- Based on the environment the can use some tools for patching like RPC (Real patching continuous), Bigfix , System manager (AWS service   and Anisble( We need to create the playbook for patch and run it ).
+         #yum update -y or yum update --secuirty
+
+Tools -- Based on the environment the can use some tools for patching like RPC (Real patching continuous), Bigfix , System manager (AWS service   and Ansible( We need to create the playbook for patch and run it ).
 
 RPC : 
 We need to add the servers name in the activity and schedule it as per patching schedule time and Execute the activity.
@@ -143,8 +145,8 @@ Note: If we want to exclude the packages like java or python (application relate
 
 There we can see the completion or failed patching status with server names. We have to login to the server and run it manually.
 
- iv.i) How to role back patching activity
- 
+ iv.i) How to roleback patching activity
+
  Login to the server and check the last updated packages by using " yum history" Here we can see the output like below mentioned.
 
 <img width="533" alt="image" src="https://user-images.githubusercontent.com/34210666/236527818-f1e48d2f-e0fe-4af4-be38-79f547021d51.png">
@@ -152,7 +154,7 @@ There we can see the completion or failed patching status with server names. We 
  
 Run the below command to role it back 
 
-  #yum history undo ID
+        #yum history undo ID
 
  iv.ii) Kernel panic error.
 
@@ -171,7 +173,7 @@ Dracut mode we can it when initramfs related file got corrupted or deleted.
 
 Here we have to take the server into rescue mode and resintall it by using below command.
 
-  #dracut -f /boot/initramfs-3.10.0-693.el7.x86_64.img $(uname -r)
+     #dracut -f /boot/initramfs-3.10.0-693.el7.x86_64.img $(uname -r)
 
 Reboot the system
 
